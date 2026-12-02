@@ -114,7 +114,7 @@ to $38.57bn, and energy margin
 from 67.9% to
 75.3%.
 
-## Questions to expect
+## Common questions
 
 **Your budget missed by 4.56%. Isn't that bad?**
 It is the result, and it is the useful part. A budget that missed and cannot explain

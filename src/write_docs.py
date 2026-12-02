@@ -385,7 +385,7 @@ to {usd(float(ps[ps.scenario == 'upside'].revenue_usd.iloc[0]))}, and energy mar
 from {float(ps[ps.scenario == 'downside'].energy_margin_pct.iloc[0]):.1f}% to
 {float(ps[ps.scenario == 'upside'].energy_margin_pct.iloc[0]):.1f}%.
 
-## Questions to expect
+## Common questions
 
 **Your budget missed by {abs(m['revenue_variance_pct'])}%. Isn't that bad?**
 It is the result, and it is the useful part. A budget that missed and cannot explain
