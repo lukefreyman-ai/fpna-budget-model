@@ -1,0 +1,79 @@
+{
+  "actuals_window": [
+    "2022-01-01",
+    "2026-09-01"
+  ],
+  "budget_year": 2026,
+  "budget_cutoff": "2025-11-01",
+  "months_measured": 9,
+  "budget_drivers_at_cutoff": {
+    "residential": {
+      "customer_growth": 0.02843,
+      "price_trend": 0.06719
+    },
+    "commercial": {
+      "customer_growth": 0.00974,
+      "price_trend": 0.04088
+    },
+    "industrial": {
+      "customer_growth": -0.02429,
+      "price_trend": 0.03563
+    }
+  },
+  "budget_revenue_usd": 28772074309.0,
+  "budget_full_year_usd": 37352360680.0,
+  "actual_revenue_usd": 27460595600.0,
+  "revenue_variance_usd": -1311478709.0,
+  "revenue_variance_pct": -4.56,
+  "sector_variance_usd": {
+    "residential": -1256309182.0,
+    "commercial": -43493437.0,
+    "industrial": -11676090.0
+  },
+  "decomposition_usd": {
+    "customer": -287995079.0,
+    "usage": 181154367.0,
+    "price": -1204343306.0,
+    "residual": -294691.68
+  },
+  "company_decomposition_usd": {
+    "volume": -56104367.0,
+    "mix": -50736345.0,
+    "price": -1204343306.0,
+    "unexplained": -294691.68
+  },
+  "worst_month": {
+    "month": "2026-09-01",
+    "variance_usd": -432834811.0,
+    "variance_pct": -11.72
+  },
+  "best_month": {
+    "month": "2026-02-01",
+    "variance_usd": 161708446.0,
+    "variance_pct": 6.45
+  },
+  "months_within_2pct": 1,
+  "gas_price_budget_usd_mmbtu": 3.42,
+  "gas_price_actual_usd_mmbtu": 3.54,
+  "cost_of_energy_budget_usd": 7586062661.0,
+  "cost_of_energy_actual_usd": 7705724560.0,
+  "energy_margin_budget_pct": 73.6,
+  "energy_margin_actual_pct": 71.9,
+  "plan_fy2027": {
+    "base": {
+      "revenue_usd": 36561498058.0,
+      "energy_margin_usd": 26568351673.0,
+      "energy_margin_pct": 72.7
+    },
+    "upside": {
+      "revenue_usd": 38573151073.0,
+      "energy_margin_usd": 29038581997.0,
+      "energy_margin_pct": 75.3
+    },
+    "downside": {
+      "revenue_usd": 34466760910.0,
+      "energy_margin_usd": 23419430998.0,
+      "energy_margin_pct": 67.9
+    }
+  }
+}
