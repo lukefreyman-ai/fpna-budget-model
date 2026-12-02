@@ -1,0 +1,37 @@
+# Every assumption the model needs that is not read from a public data file.
+# Data-driven inputs (customers, volumes, prices, gas price) come from
+# data/processed/fl_actuals.csv and are never hand-set.
+
+budget_year: 2026          # the year the budget was built for and is measured against
+plan_year: 2027            # the forward plan, run under three scenarios
+budget_cutoff: "2025-11-01"  # last month of data the FY2026 budget was allowed to see
+
+# Cost of energy is a modelled line, not a reported one. EIA does not publish a
+# monthly cost of goods sold for a state's retail electricity, so the model builds
+# it from the one real monthly cost driver that is public (Henry Hub gas) plus
+# three stated engineering assumptions.
+cost_of_energy:
+  gas_share_of_generation: 0.74   # EIA Electric Power Monthly: natural gas share of
+                                  # Florida net generation, 2024 (74%)
+  heat_rate_mmbtu_per_mwh: 7.6    # EIA: average heat rate, natural gas combined cycle
+  non_gas_cost_usd_per_mwh: 18.0  # stated placeholder for nuclear, solar, coal and
+                                  # purchased power; held flat across scenarios
+
+# FY2027 scenarios. Each number is a delta applied to the mechanical FY2027 base
+# build, so "base" is all zeros by construction.
+scenarios:
+  base:
+    customer_growth_delta_pct: 0.0
+    usage_per_customer_delta_pct: 0.0
+    price_delta_pct: 0.0
+    gas_price_delta_pct: 0.0
+  upside:
+    customer_growth_delta_pct: 0.5     # faster in-migration
+    usage_per_customer_delta_pct: 3.0  # hotter than normal summer
+    price_delta_pct: 1.5               # rate case lands
+    gas_price_delta_pct: -15.0         # cheaper fuel
+  downside:
+    customer_growth_delta_pct: -0.5
+    usage_per_customer_delta_pct: -4.0 # mild year
+    price_delta_pct: -1.0
+    gas_price_delta_pct: 30.0          # fuel spike
