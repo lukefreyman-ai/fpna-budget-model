@@ -113,8 +113,7 @@ manage, which means a miss can be attributed rather than argued about:
 revenue = customers x kWh per customer x price per kWh
 ```
 
-The test of such a model is not whether it was right. It is whether, when it was
-wrong, it says why.
+A budget like this is judged on what it can explain when it misses.
 
 ## Data
 
@@ -210,8 +209,8 @@ ${m['gas_price_budget_usd_mmbtu']} budgeted.
 
 **7. The FY{cfg['plan_year']} plan spans
 {100 * (float(ps[ps.scenario == 'upside'].revenue_usd.iloc[0]) / float(ps[ps.scenario == 'downside'].revenue_usd.iloc[0]) - 1):.0f}%
-top to bottom.** The scenarios are not a sensitivity table bolted on at the end; they
-move the same driver cells the budget uses.
+top to bottom.** The scenarios move the same driver cells the budget uses, so the
+spread is the model's own sensitivity rather than a separate table.
 
 {ptable()}
 
@@ -287,8 +286,8 @@ prices went up {yoy_26:.1f}% instead.
 
 ## Step 1: pick data where the drivers are published
 
-A driver-based model needs the quantities underneath revenue, not just revenue. Very
-few companies publish monthly unit volumes. The EIA does: Form 861M gives, for every
+A driver-based model needs the quantities underneath the revenue line. Very few
+companies publish monthly unit volumes. The EIA does: Form 861M gives, for every
 state and customer class, every month, the revenue, the megawatt hours sold, the
 number of customers and the average price. That is revenue broken into its drivers,
 published, with no modelling.

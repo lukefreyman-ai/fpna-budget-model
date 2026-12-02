@@ -26,8 +26,7 @@ manage, which means a miss can be attributed rather than argued about:
 revenue = customers x kWh per customer x price per kWh
 ```
 
-The test of such a model is not whether it was right. It is whether, when it was
-wrong, it says why.
+A budget like this is judged on what it can explain when it misses.
 
 ## Data
 
@@ -138,8 +137,8 @@ $3.42 budgeted.
 
 **7. The FY2027 plan spans
 12%
-top to bottom.** The scenarios are not a sensitivity table bolted on at the end; they
-move the same driver cells the budget uses.
+top to bottom.** The scenarios move the same driver cells the budget uses, so the
+spread is the model's own sensitivity rather than a separate table.
 
 | scenario | revenue | energy margin | margin % | vs base |
 |---|---|---|---|---|

@@ -16,8 +16,8 @@ prices went up 0.6% instead.
 
 ## Step 1: pick data where the drivers are published
 
-A driver-based model needs the quantities underneath revenue, not just revenue. Very
-few companies publish monthly unit volumes. The EIA does: Form 861M gives, for every
+A driver-based model needs the quantities underneath the revenue line. Very few
+companies publish monthly unit volumes. The EIA does: Form 861M gives, for every
 state and customer class, every month, the revenue, the megawatt hours sold, the
 number of customers and the average price. That is revenue broken into its drivers,
 published, with no modelling.
